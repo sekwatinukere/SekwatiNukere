@@ -70,12 +70,13 @@ Simulating asset price paths with geometric Brownian motion and pricing a Europe
 **Stack:** Python · NumPy · Matplotlib
 **Repo:** 
 
-#### 3. Delta-Hedged Volatility Arbitrage Backtest Engine
-Designed and backtested a volatility-harvesting strategy that shorts delta-hedged ATM straddles whenever implied volatility (IV) exceeds an expanding EWMA realized-volatility forecast.
-Modeled underlying asset and variance dynamics using a full-truncation Euler Heston scheme, incorporating a calibrated structural variance risk premium (VRP).
-Implemented discrete daily dynamic delta-hedging accounting for execution slippage: 0.5 vol points entry spread and 2 bps per unit of delta rebalanced.
-Benchmarked 3 variants across 200 independent 8-year Monte Carlo paths; the short-filtered strategy achieved a 1.48 mean Sharpe ratio with a -4.0% max drawdown, outperforming both naive shorting and two-sided trading.
-Stack: Python, NumPy, SciPy, Pandas, Matplotlib
+### 3. Volatility Arbitrage: Harvesting the Variance Risk Premium
+
+Backtesting a delta-hedged ATM straddle strategy that harvests the Variance Risk Premium (VRP) using an EWMA realized-volatility forecast. Evaluated across 200 simulated Heston stochastic-volatility paths with daily delta-hedging, bid-ask spreads, and rebalancing costs to eliminate look-ahead bias.
+
+* **Performance:** Short-filtered strategy achieved a **1.48 Mean Sharpe** and **-4.0% Max DD** (vs. 0.19 Sharpe for two-sided trading).
+* **Stack:** Python · NumPy · SciPy · Pandas · Matplotlib
+* **Repo:** 
 
 #### 4. Time Series Forecasting *(planned)*
 Comparing baseline, ARIMA and ML-based forecasts on a financial or economic series using proper walk-forward validation.

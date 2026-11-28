@@ -118,7 +118,7 @@ Exploring AI-powered student support and the ethics around it: bias, fairness, e
 
 ## 🎓 Education
 
-**BSc Data Science** · Eduvos, South Africa ·
+**BSc in Data Science**·
 
 Relevant coursework: Statistics · Linear Algebra · Calculus · Programming · Databases · Machine Learning · Artificial Intelligence · Data Analysis & Visualisation · Cloud Computing
 

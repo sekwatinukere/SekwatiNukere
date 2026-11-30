@@ -2,7 +2,7 @@
 
 ### Data Science Student | Aspiring Data Scientist & Quantitative Analyst | South Africa 🇿🇦
 
-**BSc Data Science** student at **Eduvos** who enjoys the place where **statistics, programming and decision-making meet**. I'm looking for **internships, graduate programmes and junior roles in data science, machine learning and quantitative analysis**.
+**BSc Data Science** student at **Eduvos** who enjoys the place where **statistics, programming and decision-making meet**. I'm looking for **internships, graduate programmes and junior roles in data science, machine learning, quantitative analysis and credit risk**.
 
 I build projects to learn how to take a messy dataset, ask a sharp question, model it properly, and explain the result honestly, including its limits.
 
@@ -12,6 +12,7 @@ I build projects to learn how to take a messy dataset, ask a sharp question, mod
 
 - 💼 Data Science / Data Analyst / ML internships and graduate roles
 - 📈 Quant research, quant analyst and quant developer internships or junior roles
+- 🏦 Credit risk and quantitative risk analyst internships or junior roles
 - 🤝 Mentorship, study groups and collaboration on data or finance projects
 
 **Open to:** internships · graduate programmes · junior roles · remote or South Africa-based opportunities
@@ -28,6 +29,7 @@ I like problems where numbers have to be trusted: forecasting, risk, uncertainty
 - Linear algebra and calculus for modelling
 - Time series analysis and forecasting
 - Monte Carlo simulation
+- Credit risk modelling and model validation
 - Clean, reproducible Python
 
 ---
@@ -40,6 +42,7 @@ I like problems where numbers have to be trusted: forecasting, risk, uncertainty
 | **Data & Numerics** | Pandas, NumPy, SciPy |
 | **Statistics** | Hypothesis testing, regression, distributions, confidence intervals, EDA |
 | **Machine Learning** | Scikit-learn: regression, classification, clustering, model evaluation, feature engineering |
+| **Credit Risk** | PD modelling, scorecard development (WoE / IV, logistic regression), model validation (Gini, ROC-AUC, KS, PSI), IFRS 9 staging basics |
 | **Quant Foundations** | Probability, time series, Monte Carlo simulation, risk metrics (volatility, VaR), backtesting basics |
 | **Visualisation** | Matplotlib, Seaborn, Excel |
 | **Geospatial** | GIS, geospatial analysis and mapping |
@@ -53,7 +56,15 @@ I like problems where numbers have to be trusted: forecasting, risk, uncertainty
 
 ### 📈 Quant & Finance Projects
 
-#### 1. Stock Return Analysis & Risk Metrics *(in progress)*
+### 1. Retail Credit Scoring & Default Prediction
+
+Building a retail probability-of-default (PD) model the way a bank scorecard team would: Weight-of-Evidence (WoE) binning with a points-scaled logistic-regression scorecard (600 points at 50:1 odds, 20 points to double the odds), benchmarked against raw logistic regression and gradient boosting. Evaluated on a held-out test set with Gini, ROC-AUC, KS, PSI and bootstrap confidence intervals, using train-only preprocessing to avoid leakage, plus an illustrative IFRS 9 staging and ECL layer. Currently run on synthetic data that mirrors the Give Me Some Credit schema; the real-data run is next.
+
+* **Performance:** Scorecard achieved **0.51 Gini**, **0.39 KS** and 0.76 ROC-AUC on held-out synthetic data, statistically indistinguishable from gradient boosting (bootstrap CIs overlap).
+* **Stack:** Python · Pandas · NumPy · Scikit-learn · Matplotlib
+* **Repo:**
+
+#### 2. Stock Return Analysis & Risk Metrics *(in progress)*
 Analysing historical share returns (e.g. JSE or US equities) to understand distributions, volatility and drawdowns.
 - Daily/log returns, rolling volatility, correlation matrices
 - Value at Risk (historical and parametric)
@@ -62,7 +73,7 @@ Analysing historical share returns (e.g. JSE or US equities) to understand distr
 **Stack:** Python · Pandas · NumPy · SciPy · Matplotlib
 **Repo:** · **Key finding:**
 
-#### 2. Monte Carlo Simulation for Price Paths & Option Pricing *(planned)*
+#### 3. Monte Carlo Simulation for Price Paths & Option Pricing 
 Simulating asset price paths with geometric Brownian motion and pricing a European option, then comparing against Black-Scholes.
 - Convergence as the number of simulations grows
 - Sensitivity to volatility and time to expiry
@@ -70,27 +81,19 @@ Simulating asset price paths with geometric Brownian motion and pricing a Europe
 **Stack:** Python · NumPy · Matplotlib
 **Repo:** 
 
-### 3. Volatility Arbitrage: Harvesting the Variance Risk Premium
+#### 4. Volatility Arbitrage: Harvesting the Variance Risk Premium
 
 Backtesting a delta-hedged ATM straddle strategy that harvests the Variance Risk Premium (VRP) using an EWMA realized-volatility forecast. Evaluated across 200 simulated Heston stochastic-volatility paths with daily delta-hedging, bid-ask spreads, and rebalancing costs to eliminate look-ahead bias.
 
-Performance: Short-filtered strategy achieved a 1.48 Mean Sharpe and -4.0% Max DD (vs. 0.19 Sharpe for two-sided trading).
-Stack: Python · NumPy · SciPy · Pandas · Matplotlib
-Repo:
+* **Performance:** Short-filtered strategy achieved a **1.48 Mean Sharpe** and **-4.0% Max DD** (vs. 0.19 Sharpe for two-sided trading).
+* **Stack:** Python · NumPy · SciPy · Pandas · Matplotlib
+* **Repo:** 
 
-#### 4. Time Series Forecasting *(planned)*
+#### 5. Time Series Forecasting
 Comparing baseline, ARIMA and ML-based forecasts on a financial or economic series using proper walk-forward validation.
 
 **Stack:** Python · statsmodels · Scikit-learn
 **Repo:**
-
-#### 5. Retail Credit Scoring & Default Prediction
-
-Building a retail probability-of-default (PD) model the way a bank scorecard team would: Weight-of-Evidence (WoE) binning with a points-scaled logistic-regression scorecard (600 points at 50:1 odds, 20 points to double the odds), benchmarked against raw logistic regression and gradient boosting. Evaluated on a held-out test set with Gini, ROC-AUC, KS, PSI and bootstrap confidence intervals, using train-only preprocessing to avoid leakage, plus an illustrative IFRS 9 staging and ECL layer. Currently run on synthetic data that mirrors the Give Me Some Credit schema; the real-data run is next.
-
-Performance: Scorecard achieved 0.51 Gini, 0.39 KS and 0.76 ROC-AUC on held-out synthetic data, statistically indistinguishable from gradient boosting (bootstrap CIs overlap).
-Stack: Python · Pandas · NumPy · Scikit-learn · Matplotlib
-Repo: credit-scoring-project
 
 ---
 

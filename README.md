@@ -84,6 +84,14 @@ Comparing baseline, ARIMA and ML-based forecasts on a financial or economic seri
 **Stack:** Python · statsmodels · Scikit-learn
 **Repo:**
 
+#### 5. Retail Credit Scoring & Default Prediction
+
+Building a retail probability-of-default (PD) model the way a bank scorecard team would: Weight-of-Evidence (WoE) binning with a points-scaled logistic-regression scorecard (600 points at 50:1 odds, 20 points to double the odds), benchmarked against raw logistic regression and gradient boosting. Evaluated on a held-out test set with Gini, ROC-AUC, KS, PSI and bootstrap confidence intervals, using train-only preprocessing to avoid leakage, plus an illustrative IFRS 9 staging and ECL layer. Currently run on synthetic data that mirrors the Give Me Some Credit schema; the real-data run is next.
+
+Performance: Scorecard achieved 0.51 Gini, 0.39 KS and 0.76 ROC-AUC on held-out synthetic data, statistically indistinguishable from gradient boosting (bootstrap CIs overlap).
+Stack: Python · Pandas · NumPy · Scikit-learn · Matplotlib
+Repo: credit-scoring-project
+
 ---
 
 ### 📊 Data Science Projects

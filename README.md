@@ -74,9 +74,9 @@ Simulating asset price paths with geometric Brownian motion and pricing a Europe
 
 Backtesting a delta-hedged ATM straddle strategy that harvests the Variance Risk Premium (VRP) using an EWMA realized-volatility forecast. Evaluated across 200 simulated Heston stochastic-volatility paths with daily delta-hedging, bid-ask spreads, and rebalancing costs to eliminate look-ahead bias.
 
-* **Performance:** Short-filtered strategy achieved a **1.48 Mean Sharpe** and **-4.0% Max DD** (vs. 0.19 Sharpe for two-sided trading).
-* **Stack:** Python · NumPy · SciPy · Pandas · Matplotlib
-* **Repo:** 
+Performance: Short-filtered strategy achieved a 1.48 Mean Sharpe and -4.0% Max DD (vs. 0.19 Sharpe for two-sided trading).
+Stack: Python · NumPy · SciPy · Pandas · Matplotlib
+Repo:
 
 #### 4. Time Series Forecasting *(planned)*
 Comparing baseline, ARIMA and ML-based forecasts on a financial or economic series using proper walk-forward validation.
